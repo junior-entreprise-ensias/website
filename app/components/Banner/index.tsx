@@ -38,14 +38,14 @@ const Banner = () => {
             <Link
               href="#about"
               type="button"
-              className="text-15px text-cinnabar-600 font-bold bg-white mx-2 mt-2 py-5 w-[180px] leafbutton"
+              className="text-15px text-cinnabar-600 font-bold bg-white inline-block mx-2 mt-2 py-5 w-[150px] sm:w-[180px] leafbutton"
             >
               Who are we?
             </Link>
             <Link
               href="#contact"
               type="button"
-              className="text-15px text-cinnabar-600 font-bold bg-white mx-2 mt-2 py-5 w-[180px] leafbutton-reverse"
+              className="text-15px text-cinnabar-600 font-bold bg-white inline-block mx-2 mt-2 py-5 w-[150px] sm:w-[180px] leafbutton-reverse"
             >
               Contact us
             </Link>

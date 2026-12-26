@@ -91,7 +91,7 @@ const footer = () => {
             <div className="flex gap-2 mt-5">
               <FaEnvelope className="text-cinnabar-500 text-2xl" />
               <h5 className="text-base font-normal text-white">
-                ensias.je.media@gmail.com
+                juniorentreprise@outlook.com
               </h5>
             </div>
           </div>
