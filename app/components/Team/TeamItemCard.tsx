@@ -16,7 +16,7 @@ const TeamItemCard = ({ item }: TeamItemCardProps) => {
           alt={item.name}
           width={130}
           height={130}
-          className="w-full h-full object-cover rounded-full"
+          className="w-full max-w-[180px] aspect-square object-cover rounded-full"
         />
       </div>
       <div className="team-content flex flex-col items-center justify-center">
