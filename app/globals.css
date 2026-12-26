@@ -49,7 +49,7 @@ html:not([data-scroll="0"]) .navbar {
     right: 0;
     left: 0;
     height: 100%;
-    background: url('/assets/banner/banner-img.png');
+    background: url('../public/assets/banner/banner-img.png');
     background-repeat: no-repeat;
     background-position: bottom;
     background-size: cover;
@@ -88,7 +88,7 @@ hr {
 }
 
 .bg-image-what {
-    background-image: url('/assets/clientsay/bgimage.svg');
+    background-image: url('../public/assets/clientsay/bgimage.svg');
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
