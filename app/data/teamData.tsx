@@ -38,14 +38,14 @@ export const teamData: TeamItem[] = [
   },
   {
     name: "Maryeme RABACH",
-    position: "Sponsoring",
+    position: "Sponsoring Lead",
     img: "2627/rabach.png",
     linkedin: "rabach-maryem",
     github: "maryem-rabach",
   },
   {
     name: "Sara ACHAHBAR",
-    position: "Sponsoring",
+    position: "Sponsoring Lead",
     img: "2627/achahbar.png",
     linkedin: "sara-achahbar-601b59372",
     github: "Saraaahkuelsi",
