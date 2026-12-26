@@ -4,21 +4,54 @@ import { teamData } from "../../data/teamData";
 import TeamItemCard from "./TeamItemCard";
 import Slider from "react-slick";
 import { Component } from "react";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 const team = teamData;
 
-export default class Team extends Component {
+const AUTO_SPEED = 3000;
+const CLICK_SPEED = 500;
+
+interface ArrowProps {
+  direction: "left" | "right";
+  onPress: (move?: () => void) => void;
+  onClick?: () => void; // added by react-slick
+}
+
+const Arrow = ({ direction, onPress, onClick }: ArrowProps) => (
+  <button
+    type="button"
+    aria-label={direction === "left" ? "Previous members" : "Next members"}
+    onClick={() => onPress(onClick)}
+    className={`absolute top-[180px] z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-cinnabar-600 text-white shadow-md hover:bg-cinnabar-500 ${
+      direction === "left" ? "left-2 md:left-6" : "right-2 md:right-6"
+    }`}
+  >
+    {direction === "left" ? <FaChevronLeft /> : <FaChevronRight />}
+  </button>
+);
+
+export default class Team extends Component<{}, { speed: number }> {
+  state = { speed: AUTO_SPEED };
+
+  // Arrow clicks move quickly; the automatic movement keeps its slow speed.
+  handleArrow = (move?: () => void) =>
+    this.setState({ speed: CLICK_SPEED }, move);
+
   render() {
     const settings = {
       dots: true,
       infinite: true,
       slidesToShow: 5,
       slidesToScroll: 1,
-      arrows: false,
+      arrows: true,
+      prevArrow: <Arrow direction="left" onPress={this.handleArrow} />,
+      nextArrow: <Arrow direction="right" onPress={this.handleArrow} />,
+      waitForAnimate: false, // let the arrows work while the slider is moving
+      afterChange: () => this.setState({ speed: AUTO_SPEED }),
       autoplay: true,
       swipe: true,
-      speed: 3000,
-      autoplaySpeed: 1000,
+      speed: this.state.speed,
+      autoplaySpeed: 3100, // slightly longer than AUTO_SPEED, so each move can finish
       responsive: [
         {
           breakpoint: 1024,

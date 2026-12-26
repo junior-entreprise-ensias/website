@@ -61,21 +61,31 @@ const footer = () => {
             <div className="flex gap-2 mt-5">
               <FaPhone className="text-cinnabar-500 text-2xl" />
               <Link
-                href="tel:+212708301269"
+                href="tel:+212663378296"
                 title="President"
                 className="text-base font-normal text-white"
               >
-                +212 7 71 98 43 83 (P)
+                +212 6 63 37 82 96 (P)
               </Link>
             </div>
             <div className="flex gap-2 mt-5">
               <FaPhone className="text-cinnabar-500 text-2xl" />
               <Link
-                href="tel:+212674984499"
+                href="tel:+212690309285"
                 title="Vice President"
                 className="text-base font-normal text-white"
               >
-                +212 6 27 96 76 34 (VP)
+                +212 6 90 30 92 85 (VP)
+              </Link>
+            </div>
+            <div className="flex gap-2 mt-5">
+              <FaPhone className="text-cinnabar-500 text-2xl" />
+              <Link
+                href="tel:+212626865444"
+                title="General Secretary"
+                className="text-base font-normal text-white"
+              >
+                +212 6 26 86 54 44 (SG)
               </Link>
             </div>
             <div className="flex gap-2 mt-5">
