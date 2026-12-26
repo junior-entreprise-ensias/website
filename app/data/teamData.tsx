@@ -12,15 +12,15 @@ export const teamData: TeamItem[] = [
     name: "Yasser OURAHOU",
     position: "Vice President",
     img: "2627/ourahou.png",
-    linkedin: "ayoub-kaddouri-b12630285",
-    github: "Kaddouriayoub",
+    linkedin: "yasser-ourahou-56723528a",
+    github: "yasser-oura",
   },
   {
     name: "Nisserine FATHI",
     position: "General Secretary",
     img: "2627/fathi.png",
-    linkedin: "malak-arhnouch-recherchestage-data-software",
-    github: "Malak0000",
+    linkedin: "nisrine-fathi-19a077352",
+    github: "Nisrine13",
   },
   {
     name: "Oussama SARBOUTE",
@@ -75,7 +75,7 @@ export const teamData: TeamItem[] = [
     name: "Assia AZNAG",
     position: "Design Manager",
     img: "2627/aznag.png",
-    linkedin: "aymane-el-akkioui-492982250",
+    linkedin: "assia-aznag-1b2247389",
     github: "AymaneAki",
   },
   {
