@@ -76,7 +76,7 @@ export const teamData: TeamItem[] = [
     position: "Design Manager",
     img: "2627/aznag.jpg",
     linkedin: "assia-aznag-1b2247389",
-    github: "",
+    github: "Assia-AZNAG",
   },
   {
     name: "Yassir BABA",
