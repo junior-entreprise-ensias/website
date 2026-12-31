@@ -16,7 +16,7 @@ export const teamData: TeamItem[] = [
     github: "yasser-oura",
   },
   {
-    name: "Nisserine FATHI",
+    name: "Nisrine FATHI",
     position: "General Secretary",
     img: "2627/fathi.jpg",
     linkedin: "nisrine-fathi-19a077352",
@@ -38,14 +38,14 @@ export const teamData: TeamItem[] = [
   },
   {
     name: "Maryeme RABACH",
-    position: "Sponsoring Lead",
+    position: "Sales Manager",
     img: "2627/rabach.jpg",
     linkedin: "rabach-maryem",
     github: "maryem-rabach",
   },
   {
     name: "Sara ACHAHBAR",
-    position: "Sponsoring Lead",
+    position: "Sales Manager",
     img: "2627/achahbar.jpg",
     linkedin: "sara-achahbar-601b59372",
     github: "Saraaahkuelsi",
