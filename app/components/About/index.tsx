@@ -61,19 +61,27 @@ const About = () => {
                 <div className="ps-4">
                   <h5 className="text-lg">Call to ask any question</h5>
                   <Link
-                    href="tel:+212771984383"
+                    href="tel:+212663378296"
                     title="President"
-                    className="text-cinnabar-600 text-lg mb-0"
+                    className="inline-block whitespace-nowrap text-cinnabar-600 text-lg mb-0"
                   >
-                    +212 7 71 98 43 83
+                    +212 6 63 37 82 96
                   </Link>
                   <span className="mx-2">or</span>
                   <Link
-                    href="tel:+212674984499"
+                    href="tel:+212690309285"
                     title="Vice President"
-                    className="text-cinnabar-600 text-lg mb-0"
+                    className="inline-block whitespace-nowrap text-cinnabar-600 text-lg mb-0"
                   >
-                    +212 6 74 98 44 99
+                    +212 6 90 30 92 85
+                  </Link>
+                  <span className="mx-2">or</span>
+                  <Link
+                    href="tel:+212626865444"
+                    title="General Secretary"
+                    className="inline-block whitespace-nowrap text-cinnabar-600 text-lg mb-0"
+                  >
+                    +212 6 26 86 54 44
                   </Link>
                 </div>
               </div>

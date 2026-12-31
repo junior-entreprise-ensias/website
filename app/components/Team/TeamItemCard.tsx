@@ -16,7 +16,7 @@ const TeamItemCard = ({ item }: TeamItemCardProps) => {
           alt={item.name}
           width={130}
           height={130}
-          className="w-full h-full object-cover rounded-full"
+          className="w-full max-w-[180px] aspect-square object-cover rounded-full"
         />
       </div>
       <div className="team-content flex flex-col items-center justify-center">
@@ -25,22 +25,26 @@ const TeamItemCard = ({ item }: TeamItemCardProps) => {
         </h3>
         <p className="text-sm text-center text-gray-600 mb-2">{item.position}</p>
         <div className="team-social flex gap-2">
-          <a
-            href={`https://www.linkedin.com/in/${item.linkedin}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-cinnabar-600 hover:text-cinnabar-500"
-          >
-            <FaLinkedin />
-          </a>
-          <a
-            href={`https://github.com/${item.github}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-cinnabar-600 hover:text-cinnabar-500"
-          >
-            <FaGithub />
-          </a>
+          {item.linkedin && (
+            <a
+              href={`https://www.linkedin.com/in/${item.linkedin}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-cinnabar-600 hover:text-cinnabar-500"
+            >
+              <FaLinkedin />
+            </a>
+          )}
+          {item.github && (
+            <a
+              href={`https://github.com/${item.github}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-cinnabar-600 hover:text-cinnabar-500"
+            >
+              <FaGithub />
+            </a>
+          )}
         </div>
       </div>
     </div>
